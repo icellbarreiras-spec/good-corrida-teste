@@ -1,0 +1,9 @@
+GOOD CORRIDA — LOGO ATUALIZADA V12
+
+1. Envie para a RAIZ do repositorio GitHub Pages TODOS os arquivos deste pacote.
+2. Substitua os existentes, mantendo o nome index.html.
+3. Aguarde a publicacao concluir, reabra a pagina e atualize.
+4. Se o Android mantiver o icone anterior, remova o atalho/PWA antigo e instale o app novamente pelo Chrome.
+
+Somente aparencia do icone, manifesto e cache foram alterados; as funcoes do Good Corrida V11 foram preservadas.
+Nunca publique arquivos de senhas ou chaves secretas.
