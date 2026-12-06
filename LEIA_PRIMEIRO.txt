@@ -1,9 +1,0 @@
-GOOD CORRIDA V11 - Avisos com aplicativo aberto + estrutura PWA
-
-Envie os arquivos index.html, manifest.webmanifest, icon.svg, icon-192.png, icon-512.png, sw.js e .nojekyll para a raiz do repositório GitHub Pages.
-Abra o link HTTPS e recarregue a página (se necessário feche a aba antiga para receber a atualização).
-Em cada conta, toque no botão "Ativar avisos" e permita notificações.
-Teste: conta Contabilidade cria corrida; motorista Info Cell recebe aviso; aceita; cliente recebe aviso; conclui; cliente recebe aviso.
-IMPORTANTE: notificações do sistema funcionam apenas enquanto o aplicativo está aberto (sem Web Push / FCM). A verificação automática ocorre quando a aba está visível.
-NÃO é APK, nem sistema de transporte homologado. O PWA permite instalação pelo navegador Android, quando compatível.
-O Supabase, GPS e mapas continuam exigindo internet, permissão e HTTPS. Nenhum SQL novo.
